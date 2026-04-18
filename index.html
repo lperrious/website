@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/pixel-favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Louis Rob</title>
+    <meta
+      name="description"
+      content="Engineering Manager at Cloudflare, leading the Agents & Sandbox teams. Based in London, UK."
+    />
+    <script>
+      ;(() => {
+        const savedTheme = localStorage.getItem('theme') || 'light'
+        if (savedTheme === 'dark') {
+          document.documentElement.dataset.theme = 'dark'
+        }
+      })()
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
